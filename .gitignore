@@ -1,0 +1,12 @@
+# Ignore the python virtual environment files
+.venv/
+__pycache__/
+
+# Ignore your actual personal PDF files
+*.pdf
+
+# Ignore your secret API keys if you store them locally
+.env
+
+# Ignore temporary debug extraction text files
+debug_pdf_output.txt

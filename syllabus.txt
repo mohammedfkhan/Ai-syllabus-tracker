@@ -1,0 +1,13 @@
+CS 2337 - Computer Science II
+University of Texas at Dallas
+Semester: Fall
+
+Grading Scale:
+- Homework: 20%
+- Project 1 (Linked Lists): 15% due on October 12
+- Project 2 (Binary Search Trees): 15% due on November 16
+- Midterm Exam: 25% on October 5
+- Final Exam: 25% on December 14
+
+Course Description:
+This course covers advanced data structures, including recursion, linked lists, and binary trees.

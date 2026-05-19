@@ -1,0 +1,36 @@
+{
+    "course_name": "Math 2414 Integral Calculus",
+    "semester": "Spring 2026",
+    "assessments": [
+        {
+            "name": "Digital Homework Sets (DHWs)",
+            "due_date": "Various, see schedule for individual deadlines (last one due May 3, 2026)",
+            "weight": "10%"
+        },
+        {
+            "name": "Handwritten Homework Sets (GHWs)",
+            "due_date": "Various, see schedule for individual deadlines (last one due May 4, 2026)",
+            "weight": "10%"
+        },
+        {
+            "name": "Quizzes",
+            "due_date": "Various, see schedule for individual deadlines (last one due April 27, 2026)",
+            "weight": "15%"
+        },
+        {
+            "name": "Exam 1",
+            "due_date": "February 27, 2026, 7:00-8:15pm",
+            "weight": "Weight is either 15% or 25% depending on performance relative to Exam 2 (total 40%)"
+        },
+        {
+            "name": "Exam 2",
+            "due_date": "April 10, 2026, 7:00-8:15pm",
+            "weight": "Weight is either 15% or 25% depending on performance relative to Exam 1 (total 40%)"
+        },
+        {
+            "name": "Final Exam",
+            "due_date": "May 13, 2026, 8am \u2013 10:45am",
+            "weight": "25%"
+        }
+    ]
+}
